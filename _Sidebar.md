@@ -4,7 +4,7 @@
 
 ## Notes and Documentation
 * [Basic Turing Tumble notes](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Preliminary-Notes-on-Turing-Tumble)
-* Note2
+* [Java Swing notes](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Notes-on-Java-Swing)
 
 ## Wireframes
 * Wireframes
