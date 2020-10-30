@@ -3,7 +3,7 @@
 ### [Installation](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Installation)
 
 ## Notes and Documentation
-* Note1
+* [Basic Turing Tumble notes](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Preliminary-Notes-on-Turing-Tumble)
 * Note2
 
 ## Wireframes
