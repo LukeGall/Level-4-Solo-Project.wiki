@@ -6,6 +6,7 @@
 * [Basic Turing Tumble notes](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Preliminary-Notes-on-Turing-Tumble)
 * [Java Swing notes](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Notes-on-Java-Swing)
 * [JS Framework notes](https://github.com/LukeGall/Level-4-Solo-Project/wiki/JS-Framework-notes)
+* [Matter JS notes](https://github.com/LukeGall/Level-4-Solo-Project/wiki/MatterJS-notes)
 
 ## Wireframes
 * Wireframes
