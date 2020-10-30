@@ -7,6 +7,7 @@
 * [Java Swing notes](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Notes-on-Java-Swing)
 * [JS Framework notes](https://github.com/LukeGall/Level-4-Solo-Project/wiki/JS-Framework-notes)
 * [Matter JS notes](https://github.com/LukeGall/Level-4-Solo-Project/wiki/MatterJS-notes)
+* [Virtual Boardgame nots](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Online-Board-Games)
 
 ## Wireframes
 * Wireframes
