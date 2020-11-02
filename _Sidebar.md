@@ -11,7 +11,9 @@
 * [Logic of Turing Tumble pieces](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Turing-Tumble-logic)
 
 ## Wireframes
-* Wireframes
+* [Main page wireframe 1](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Main-page-wireframe-1)
+* [Main page wireframe 2](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Main-page-wireframe-2)
+* [Board wireframe](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Board-component-wireframe)
 
 ## Literature Review
 * Paper 1
