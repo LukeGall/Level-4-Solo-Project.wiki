@@ -17,5 +17,5 @@
 * [Board wireframe](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Board-component-wireframe)
 
 ## Literature Review
-* Paper 1
+* [Paper summary 1](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Paper-summary-1)
 * Paper 2 etc
