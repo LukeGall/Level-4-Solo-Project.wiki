@@ -18,4 +18,8 @@
 
 ## Literature Review
 * [Paper summary 1](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Paper-summary-1)
-* Paper 2 etc
+* [Paper summary 2](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Paper-summary-2)
+* [Paper summary 3](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Paper-summary-3)
+* [Paper summary 4](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Paper-summary-4)
+* [Paper summary 5](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Paper-summary-5)
+* [Lit Review](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Lit-Review)
