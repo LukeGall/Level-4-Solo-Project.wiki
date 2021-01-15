@@ -64,3 +64,31 @@ A condition to check the marble is within the play bounds of the board
 
 ## marbleFall
 A function that resets the `inPlayMarble` and pauses execution
+
+## workOutFlipperColour
+A function which takes a `Marble` and works out which new marbles it will release. It first checks if the marble is on the last possible `CompSlot` piece, which is on the last row in the centre, it will then process this marble using that piece. It will check the y position of the marble and release a blue or red marble accordingly. It will update the `collectMarbles` list by calling the `updateList` function
+
+## updateList
+This function updates the list of `MarblePair` held by the board. If the last marble pair is the same colour as the one just collected it will update this lists number. If not it will add a new Pair to the list of the marble colour collected. 
+
+## getSetOfJoining
+This function uses a breadth first style search approach to find all the connected `GearBit` pieces and return this set. It has a `setVisited` parameter which stores the list of positions it has visited it uses a string to ensure that the JS set can't compare the objects added as adding the `Pos` object, which is used to represent the positions of pieces, doesn't detect the same objects added as JS defines all objects as unique unless pointing at the same location and you can not add a equals method like in Java. 
+
+It gets the x and y position of the piece and then gets the slot it represents. If this slot isn't null and contains a `Gear` or `GearBit` piece it will add the `GearBit` object to the `acceptedSet` and then for every connecting location it will call `getSetOfJoining` recursively if it isn't in the visited set
+
+## gearSpin
+This function first uses `getSetOfJoinging` to get the set of `GearBit`s that are all connected together. It starts by going for each piece in the set but firstly gets the direction of the first GearBit in the set and stores this value. After the first piece it will then go through the rest of the pieces and switch the direction of any GearBit if it doesn't match the first reached piece
+
+## clickPiece
+This function is called from the slot that gets clicked, it gets the position of this component. It returns a boolean `changed` if the slot had it's piece changed. If the marble is intercepted it will first reset the inPlayMarble to ensure that an intercepted marble can't get given a new piece where it is currently positioned on the board. It then goes through a switch statement to create the new Piece that will be added to the slot. If `Piece` enum is delete then the `newPiece` will just be set to null. 
+
+If it delete was held it checks that the slot has a piece to delete and that isn't locked, if true then it will delete this piece and set `changed` to true.
+
+If the slot clicked was a `Pin` and the user is holding a `Gear` then it will check this slot is empty before adding this `Gear` to this slot. After adding a Gear it will make sure to call the `gearSpin` function.
+
+Else if the slot clicked was a 'CompSlot' it checks if there isn't a piece or if the slot isn't locked and it isn't trying to replace a slot's piece with the same piece. It will set `changed` to true and add this new piece, if this piece is a Gear or GearBit then it will gearSpin in this position.
+
+At the end of the function it will check if the piece has been changed, if it hasn't then it will call the pieces `click` function. If this piece was A Gear or GearBit then it should spin this piece.
+
+## setExample
+Gets the slots from the example object using a switch statement then sets the boards slots to the returned slots.
