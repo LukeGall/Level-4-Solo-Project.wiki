@@ -9,6 +9,11 @@
 * [Matter JS notes](https://github.com/LukeGall/Level-4-Solo-Project/wiki/MatterJS-notes)
 * [Virtual Boardgame nots](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Online-Board-Games)
 * [Logic of Turing Tumble pieces](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Turing-Tumble-logic)
+### Code Documentation
+* [Board class](https://github.com/LukeGall/Level-4-Solo-Project/wiki/board.ts)
+* [Board Pieces](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Board-pieces)
+* [Direction & Pos](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Direction-and-Pos)
+* [Slots](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Slots,-CompSlot-and-Pin)
 
 ## Wireframes
 * [Main page wireframe 1](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Main-page-wireframe-1)
