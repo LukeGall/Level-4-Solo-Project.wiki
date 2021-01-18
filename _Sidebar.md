@@ -11,6 +11,7 @@
 * [Logic of Turing Tumble pieces](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Turing-Tumble-logic)
 ### Code Documentation
 * [Board class](https://github.com/LukeGall/Level-4-Solo-Project/wiki/board.ts)
+* [Puzzle board](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Puzzle-board)
 * [Board Pieces](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Board-pieces)
 * [Direction & Pos](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Direction-and-Pos)
 * [Slots](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Slots,-CompSlot-and-Pin)
