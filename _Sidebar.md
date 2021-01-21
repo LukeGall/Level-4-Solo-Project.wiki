@@ -10,11 +10,29 @@
 * [Virtual Boardgame nots](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Online-Board-Games)
 * [Logic of Turing Tumble pieces](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Turing-Tumble-logic)
 ### Code Documentation
+Classes
 * [Board class](https://github.com/LukeGall/Level-4-Solo-Project/wiki/board.ts)
 * [Puzzle board](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Puzzle-board)
 * [Board Pieces](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Board-pieces)
 * [Direction & Pos](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Direction-and-Pos)
 * [Slots](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Slots,-CompSlot-and-Pin)
+* [MakePuzzle Service](https://github.com/LukeGall/Level-4-Solo-Project/wiki/MakePuzzle-Service)
+* [Marble & MarblePair](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Marble-and-MarblePair)
+
+Components
+* [Sidenav Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Sidenav-Component)
+* [Selection Bar Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Selection-Bar-Component)
+* [Puzzle List Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Puzzle-List-Component)
+* [Puzzle Card Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Puzzle-Card-Component)
+* [Prompt Card Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Prompt-Card-Component)
+* [Play Puzzle Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Play-Puzzle-Component)
+* [Plain Board Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Plain-board-Component)
+* [Pin Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Pin-Component)
+* [Make Puzzle Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Make-Puzzle-Component)
+* [Home & Tutorial Page](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Home-&-Tutorial-pages)
+* [Component Slot Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Comp-Slot-Component)
+* [Board Part Components](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Board-Part-Components)
+* [Board Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Board-Component)
 
 ## Wireframes
 * [Main page wireframe 1](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Main-page-wireframe-1)
