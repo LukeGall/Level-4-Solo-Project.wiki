@@ -1,4 +1,4 @@
-# Pin Component
+# Slot Component
 ## Component
 ### Properties 
 * @Input Slot - The property that holds the Slot object that is passed to this component
