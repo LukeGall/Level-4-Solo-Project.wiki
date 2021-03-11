@@ -27,10 +27,9 @@ Components
 * [Prompt Card Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Prompt-Card-Component)
 * [Play Puzzle Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Play-Puzzle-Component)
 * [Plain Board Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Plain-board-Component)
-* [Pin Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Pin-Component)
+* [Slot Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Slot-Component)
 * [Make Puzzle Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Make-Puzzle-Component)
 * [Home & Tutorial Page](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Home-&-Tutorial-pages)
-* [Component Slot Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Comp-Slot-Component)
 * [Board Part Components](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Board-Part-Components)
 * [Board Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Board-Component)
 
