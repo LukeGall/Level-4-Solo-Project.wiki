@@ -9,6 +9,7 @@
 * [Matter JS notes](https://github.com/LukeGall/Level-4-Solo-Project/wiki/MatterJS-notes)
 * [Virtual Boardgame nots](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Online-Board-Games)
 * [Logic of Turing Tumble pieces](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Turing-Tumble-logic)
+* [Future Work](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Future-Work)
 ### Code Documentation
 Classes
 * [Board class](https://github.com/LukeGall/Level-4-Solo-Project/wiki/board.ts)
