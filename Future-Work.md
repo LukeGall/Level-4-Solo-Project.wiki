@@ -1,9 +1,9 @@
 # Future Work Ideas
 ## Add Custom Board layouts
-Currently all boards follow the physical version, users could have the ability to edit the layout by placing different dispensers, flippers and editing the board size or have different sets they can choose.
+Currently all boards follow the physical version, users could have the ability to edit the layout by placing different dispensers, flippers and editing the board size or have different sets they can choose. Work for this has been started on the 'CustomBoardLayouts' branch but has been left for future work
 
 Would need to 
-* Add new 'Slot' classes for dispenser and flipper that could then fit in the boards slot array
+* Add new 'Slot' classes for dispenser and flipper that could then fit in the boards slot array - done
 * Update puzzles currently stored on the server to include these new types
 * Update the convert feature to include these new slots
 * Add an 'edit mode' to the plain board component that would then let you add new slots etc
