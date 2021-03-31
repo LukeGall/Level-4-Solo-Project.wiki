@@ -1,5 +1,5 @@
 # Selection Bar Component
-This component is used in almost every view with a board and is used to select pieces, options and confirmations when acting with a plain board or puzzle board.
+This component is used in almost every view with a board and is used to select pieces, options and confirmations when acting with a plain board or puzzle board. This uses an onPush change detection strategy to only update when it's 'input' properties change, when they do the 'ngChanges' function is called to update different booleans.  
 
 ## Component
 ### Properties
@@ -16,6 +16,9 @@ This component is used in almost every view with a board and is used to select p
 * @Output displayAnswer - The output event for show solution button for the puzzle
 * @Output clearMarbles - The output event for when the user wished to clear the collected marbles
 * @Output exampleEmitter - The output event to choice which example to place onto the board
+* @Output goBack - The output event when a user goes back a stage when creating a puzzle
+* notStarting - boolean that indicates if the puzzle is starting
+* isPlaying - boolean indicating if the puzzle board is getting played
 
 ### clicked
 The function to emit which piece was clicked
@@ -29,16 +32,16 @@ A simple boolean function to check if the piece is currently being held, used in
 ### hasAmount
 A check to see if the pieces should display the number available, only used for puzzle board
 
-### notStarting
+### getNotStarting
 A simple boolean check function 
 
 ### getInfo
 Uses a switch statement to get the tooltip information for the pieces to be displayed to the user
 
 ### getPic
-Uses a switch statement to get the picture of the piece to display
+Uses a service to get the image of a piece
 
-### isPlaying
+### getIsPlaying
 A simple boolean function to check the board state
 
 ### getDiff
