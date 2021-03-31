@@ -26,7 +26,7 @@ Try to make the program more efficient
 Add more information and make it more eye catching, maybe add animations of boards in play
 
 ## Interactive tutorial
-Add a new page where it is an interactive tutorial where users can play through a board or puzzle with prompts on how to play the game and how pieces work
+AN interactive tutorial has been added but more work can be added to focus on different elements of the site including playing and making puzzles.
 
 ## Puzzle Environment Improvements
 Add new features to improve the online puzzle environment including 
