@@ -20,6 +20,7 @@ Classes
 * [MakePuzzle Service](https://github.com/LukeGall/Level-4-Solo-Project/wiki/MakePuzzle-Service)
 * [Marble & MarblePair](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Marble-and-MarblePair)
 * [Convert Function](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Convert-Functions)
+* [Slot Pipe](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Slot-Background-Pipe)
 
 Components
 * [Sidenav Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Sidenav-Component)
