@@ -10,6 +10,9 @@ This abstract class is used to represent the various pieces that can be placed o
 * locked - A boolean to indicate if the piece is locked, so it can't be edited
 * info - A string which will be used to display a tooltip when a user hovers over the button to select the board piece
 
+## ProcessMarble
+When a piece processes a marble it will make the changes to the marble given but then make a new 'Marble' object with these properties, before returning itself if it changed and the new marble in an array. By returning a new Marble instance, it makes sure that the inPlay marble property of the board class works with 'immutable' marbles such that the 'onPush' change detection strategy works.
+
 # Bit piece
 This piece extends the BoardPiece abstract class and contains it's required assets and information. When it processes a marble it will send the marble in the opposite direction to where the Bit is facing and then switch the Bit's direction. Changing it's state after it has processed a marble lets the Bit 'save' state
 
