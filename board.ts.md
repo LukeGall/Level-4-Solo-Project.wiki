@@ -53,7 +53,7 @@ An async function which can only be entered if the `playLock` is free. It will t
 A function that returns a promise that resolves itself after waiting for the time held in `speedInMs`
 
 ## dropMarble
-This function is responsible for dealing with the logic of the marble going down the board while in play. It first gets the `inPlayMarble` and checks that it is within the bounds of play using the `marbleInBounds` function and hasn't been intercepted. If true it will get the current slot that the marble is over using its position values. If this slot is a `CompSlot` it will then get the piece it holds and call it's `processMarble` function which will move the marble down the board. If the piece the marble has gone through was a `GearBit` then it will also call the `gearSpin` function. It will finally check that if the marble goes of the side of the board, it will reset these positions to mimic the behaviour in the physical Turing Tumble game where there is walls to stop the marble going to far to the left or right.
+This function is responsible for dealing with the logic of the marble going down the board while in play. It first gets the `inPlayMarble` and checks that it is within the bounds of play using the `marbleInBounds` function and hasn't been intercepted. If true it will get the current slot that the marble is over using its position values. If this slot is a `CompSlot` it will then get the piece it holds and call it's `processMarble` function this function returns the new marble to update and if the piece changes as well. If the piece returned by the process marble isn't null (so has been changed) then it will set the new piece as well as the new marble. By getting new marbles and pieces it keeps the slot piece as 'immutable' and helps with the change detection. If the piece the marble has gone through was a `GearBit` then it will also call the `gearSpin` function. It will finally check that if the marble goes of the side of the board, it will reset these positions to mimic the behaviour in the physical Turing Tumble game where there is walls to stop the marble going to far to the left or right.
 
 If the `CompSlot` has no piece or the marble reaches a `Pin` then the marble will fall.
 
@@ -74,21 +74,28 @@ This function updates the list of `MarblePair` held by the board. If the last ma
 ## getSetOfJoining
 This function uses a breadth first style search approach to find all the connected `GearBit` pieces and return this set. It has a `setVisited` parameter which stores the list of positions it has visited it uses a string to ensure that the JS set can't compare the objects added as adding the `Pos` object, which is used to represent the positions of pieces, doesn't detect the same objects added as JS defines all objects as unique unless pointing at the same location and you can not add a equals method like in Java. 
 
-It gets the x and y position of the piece and then gets the slot it represents. If this slot isn't null and contains a `Gear` or `GearBit` piece it will add the `GearBit` object to the `acceptedSet` and then for every connecting location it will call `getSetOfJoining` recursively if it isn't in the visited set
+It gets the x and y position of the piece and then gets the slot it represents. If this slot isn't null and contains a `Gear` or `GearBit` piece it will add the `GearBit` object to the `acceptedSet` and then for every connecting location it will call `getSetOfJoining` recursively if it isn't in the visited set.
 
 ## gearSpin
-This function first uses `getSetOfJoinging` to get the set of `GearBit`s that are all connected together. It starts by going for each piece in the set but firstly gets the direction of the first GearBit in the set and stores this value. After the first piece it will then go through the rest of the pieces and switch the direction of any GearBit if it doesn't match the first reached piece
+This function first uses `getSetOfJoinging` to get the set of `GearBit`s that are all connected together. It starts by going for each piece in the set but firstly gets the direction of the first GearBit in the set and stores this value. After the first piece it will then go through the rest of the pieces and switch the direction of any GearBit if it doesn't match the first reached piece.
 
 ## clickPiece
-This function is called from the slot that gets clicked, it gets the position of this component. It returns a boolean `changed` if the slot had it's piece changed. If the marble is intercepted it will first reset the inPlayMarble to ensure that an intercepted marble can't get given a new piece where it is currently positioned on the board. It then goes through a switch statement to create the new Piece that will be added to the slot. If `Piece` enum is delete then the `newPiece` will just be set to null. 
+This function is called from the slot that gets clicked, it gets the position of this slot. It returns a boolean `changed` if the slot had it's piece changed. If the marble is intercepted it will first reset the inPlayMarble to ensure that an intercepted marble can't get given a new piece where it is currently positioned on the board. If we are clicking a slot that contains a piece then we work out the opposite direction for when we need to just change this piece's direction. It then uses a private function 'getNewPiece' to get a new Piece object based on the currently 'heldPiece'. 
 
-If it delete was held it checks that the slot has a piece to delete and that isn't locked, if true then it will delete this piece and set `changed` to true.
+If delete was held it checks that the slot has a piece to delete and that isn't locked, if true then it will delete this piece and set `changed` to true.
 
 If the slot clicked was a `Pin` and the user is holding a `Gear` then it will check this slot is empty before adding this `Gear` to this slot. After adding a Gear it will make sure to call the `gearSpin` function.
 
 Else if the slot clicked was a 'CompSlot' it checks if there isn't a piece or if the slot isn't locked and it isn't trying to replace a slot's piece with the same piece. It will set `changed` to true and add this new piece, if this piece is a Gear or GearBit then it will gearSpin in this position.
 
-At the end of the function it will check if the piece has been changed, if it hasn't then it will call the pieces `click` function. If this piece was A Gear or GearBit then it should spin this piece.
+At the end of the function it will check if the piece has been changed, if it hasn't then it will call the pieces `click` function if locked otherwise will just place the newPiece in this slot (which has already had its direction flipped). If this piece was A Gear or GearBit then it should spin this piece as well.
 
 ## setExample
 Gets the slots from the example object using a switch statement then sets the boards slots to the returned slots.
+
+## getNewPiece
+Takes a 'Piece', 'Direction', 'Pos' and an optional 'boolean'
+
+This function is a switch statement that creates a piece based on the given 'oldPiece'. So if given a Ramp it will make a new Ramp, this makes a new Piece instead of just updating it in order to improve the Change Detection of the site. 
+
+If a Gear Bit is to be made it will also work out the 'connections' of this Gear Bit, this is needed for the small white arrows of the piece when on the board. It will work out if it has Gears above, left, right or below it adding a number to a 'connections' list.    
