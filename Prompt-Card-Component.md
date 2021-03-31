@@ -1,5 +1,5 @@
 # Prompt Card Component
-This component is used when creating a puzzle to give details on how to proceed with creation.
+This component is used when creating a puzzle to give details on how to proceed with creation. Uses 'onPush' change detection strategy to improve runtime performance. 
 
 ## Component
 ### Properties
