@@ -29,10 +29,16 @@ Sets the board state to the completed done state and then clones the solutionSlo
 Clones the solutionSlot and sets it to the displayed slots
 
 ## resetBoard
-Will firstly reset the inPlayMarble and remove the collected marbles. If the board is in the solutionMaking phase it will reset the marbles by setting them to the starting slots and resets the `boardPieces` so it doesn't over count the amount of pieces needed to complete the puzzle. If the phase is playing then it will reset the pieces to the boardPieces to the numbers set while creating the puzzles. It will also reset the marbles to their starting values as well, so users get the correct amount needed to complete the puzzles
+Will firstly reset the inPlayMarble and remove the collected marbles. If the board is in the solutionMaking phase it will reset the marbles by setting them to the starting slots and resets the `boardPieces` so it doesn't over count the amount of pieces needed to complete the puzzle. If the phase is playing then it will reset the pieces to the boardPieces to the numbers set while creating the puzzles. It will also reset the marbles to their starting values as well, so users get the correct amount needed to complete the puzzles.
 
 ## clearMarble
-Calls the super version found in the Board class while also resetting the blue and red marble variables
+Calls the super version found in the Board class while also resetting the blue and red marble variables.
+
+## goBackToStarting
+Goes back to the starting setup phase, setting the new phase and making the board slots go back to the starting slots.
+
+## goBackToSolution
+Goes back to the solution phase of the puzzle.
 
 ## clickPiece
 During the inital starting phase this function just calls the version in the Board class.
