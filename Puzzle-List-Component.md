@@ -18,6 +18,9 @@
 ### ngOnInit 
 This lifecycle hook calls the following function when this component is initialised. This function uses the puzzleService to get an Observable object using the given path to access the external firebase server. After subscribing to this observable object it shall set the list of puzzles to the puzzle created after using the toPuzzle function which creates a puzzle object from a JSON string representation. The fullPuzzle list is then cloned from this list and the puzzlePage is creaetd from a slice of this full page.
 
+### pageSizeChange
+The function that updates how many puzzles should be displayed in every page
+
 ### setPuzzleTo
 This function sets the puzzleId to the number given plus the pageSize times the curIndex to ensure that the puzzleId is correct for the fullPuzzlelist
 
@@ -49,6 +52,8 @@ This function is used when a user selects one of the auto complete options. It g
 This page uses a loading spinner at the top of the page until the puzzle list if filled by the puzzleService call to get the puzzles from the backend server. After getting the list of the puzzles it will check if the puzzleId is null if so it shows the lists of puzzles using an ngFor to loop through the puzzles on the current page and display them using the puzzle card component. 
 
 The page has a difficulty filter at the top which uses a material chip list which allows users to add difficult inputs following the material UI convention, the input form is given the autoComplete details and will return the value inputted by the user to the addDiff function. Every value in the difficulty list is displayed in the material chip list and can be removed by using by clicking on the 'x' next to it's value.
+
+It has a form input at the top of the page where users can update the number of puzzles they want displayed per page. Only edited on 'Enter' press
 
 The page contains a paginator as the footer using a Material paginator component to select the page the user wishes to access.
 
