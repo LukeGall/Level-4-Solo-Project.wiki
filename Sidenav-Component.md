@@ -1,5 +1,5 @@
 # Sidenav Component
-This component is always at the side of the page and can be displayed using the hamburger menu on the top toolbar.
+This component is always at the side of the page and can be displayed using the hamburger menu on the top toolbar. Uses 'onPush' detection strategy as it won't need to update based on events 
 
 ## Component
 The component class uses the authentication service in it's constructor so it can call login functions
