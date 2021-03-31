@@ -35,6 +35,7 @@ Components
 * [Home & Tutorial Page](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Home-&-Tutorial-pages)
 * [Board Part Components](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Board-Part-Components)
 * [Board Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Board-Component)
+* [Interactive Component](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Interactive-Tutorial) 
 
 ## Wireframes
 * [Main page wireframe 1](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Main-page-wireframe-1)
