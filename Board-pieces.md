@@ -20,7 +20,14 @@ This piece extends the BoardPiece abstract class and contains it's required asse
 This piece extends the abstract class and contains it's required assets and information. When it processes a marble it sends the marble in the direction it is already going.
 
 # GearBit piece
-This piece extends the abstract class and contains it's required assets and information. When it processes a marble it has the same logic as Bit piece, so it sends the marble in the opposite direction and then will change the direction the GearBit is pointing
+This piece extends the abstract class and contains it's required assets and information. When it processes a marble it has the same logic as Bit piece, so it sends the marble in the opposite direction and then will change the direction the GearBit is pointing.
+
+This piece also contains an array of 'joins' containing a number for every Gear connection it has.
+* 1 = Gear to the left
+* 2 = Gear above
+* 3 = Gear to the right
+* 4 = Gear below
+The array can contain a combination of these number to indicated possible Gear connections
 
 # Gear piece
 This piece extends the abstract class and contains it's required assets and information. It can't process a marble so it changes it's direction to stopped and gives the marble an incorrect position. 
