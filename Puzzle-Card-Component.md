@@ -1,5 +1,7 @@
 # Puzzle Card Component
 ## Component
+Uses a 'onPush' change detection strategy to improve runtime performance. 
+
 ### Properties
 * @Input puzzle - Gets given the puzzle that it will display on it's card based template
 * @Input index - The number given to this puzzle such that when it emits to it's parent component that it has been clicked it shall return which puzzle it was
