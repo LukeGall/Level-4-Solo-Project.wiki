@@ -8,14 +8,26 @@
 * @Input heldPiece - This is required for the ghost image feature
 * @Output slotClicked - An EventEmitter that will emit the position of this component to it's parent component
 
+* shouldHover - Boolean indicating if this slot will have a hover feature
+* img - The image of the slot
+* pieceImage - The image of a possible piece
+* marbleFall - A boolean indicating if a marble has fallen in this slot
+* marbleImage - The image of the marble that has fallen in the slot
+
+### ngOnChanges
+Called when an event happens to check if any changes need to update booleans indicating if the images should be shown
+
 ### isMarbleFall
 A simple function used to check if the in play marble is currently over the Pin component, used to check if it has fallen
 
-### shouldHover
+### getMarbleFallImg
+Return the string of fallen marble string
+
+### getShouldHover
 Checks if the current piece should activate the ghost image 
 
 ### getImg
-Gets the image for either piece or compslot image
+Gets the image for either piece or compslot image 
 
 ### getPieceImage
 Gets the image for the piece it should display
