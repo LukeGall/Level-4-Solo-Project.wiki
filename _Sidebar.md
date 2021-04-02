@@ -10,6 +10,8 @@
 * [Virtual Boardgame nots](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Online-Board-Games)
 * [Logic of Turing Tumble pieces](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Turing-Tumble-logic)
 * [Future Work](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Future-Work)
+* [Consent Form](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Consent-form)
+* [External Libraries Used](https://github.com/LukeGall/Level-4-Solo-Project/wiki/External-Libraries-Used)
 ### Code Documentation
 Classes
 * [Board class](https://github.com/LukeGall/Level-4-Solo-Project/wiki/board.ts)
