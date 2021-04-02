@@ -12,6 +12,7 @@
 * [Future Work](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Future-Work)
 * [Consent Form](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Consent-form)
 * [External Libraries Used](https://github.com/LukeGall/Level-4-Solo-Project/wiki/External-Libraries-Used)
+* [Issues experienced](https://github.com/LukeGall/Level-4-Solo-Project/wiki/Issues-experienced-during-development)
 ### Code Documentation
 Classes
 * [Board class](https://github.com/LukeGall/Level-4-Solo-Project/wiki/board.ts)
